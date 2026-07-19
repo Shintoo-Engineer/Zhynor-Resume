@@ -5,9 +5,8 @@ compatibility_date = "2024-11-01"
 # Create with: wrangler kv namespace create ENTITLEMENTS
 # Then paste the returned id below.
 kv_namespaces = [
-  { binding = "ENTITLEMENTS", id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+  { binding = "ENTITLEMENTS", id = "45b5345d99f44829a520d1a578df7b88" }
 ]
-
 # Secrets (never put these in this file — set them with `wrangler secret put`):
 #   wrangler secret put RAZORPAY_KEY_ID
 #   wrangler secret put RAZORPAY_KEY_SECRET
@@ -15,4 +14,4 @@ kv_namespaces = [
 #
 # Plain (non-secret) var — the deployed frontend's origin, for CORS:
 [vars]
-ALLOWED_ORIGIN = "https://your-frontend-domain.pages.dev"
+ALLOWED_ORIGIN = "https://zhynor-resume.pages.dev"
