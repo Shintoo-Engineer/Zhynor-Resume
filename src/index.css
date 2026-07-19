@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@media print {
+  body, html {
+    background: white !important;
+    color: black !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Hide header, navigation sidebar, actions, and watermark elements when printing */
+  header, nav, aside, button, .no-print, .print\:hidden, .watermark-overlay, [role="button"], select, input, textarea {
+    display: none !important;
+  }
+
+  /* Isolate and format the printable container */
+  #printable-resume-container {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: white !important;
+  }
+
+  /* Ensure background colors are preserved */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
