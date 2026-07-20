@@ -29,7 +29,7 @@ export function LandingPage({ onSignIn }: Props) {
         <div className="grid md:grid-cols-2 gap-10 items-center pt-8 md:pt-16">
           <div>
             <span className="inline-block text-[11px] font-semibold tracking-wide uppercase text-indigo-700 bg-indigo-100 px-3 py-1 rounded-full mb-4">
-              Free forever · No AI subscription needed
+              Powered by Zhynor Technologies
             </span>
             <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
               Create ATS-friendly resumes in minutes.
@@ -43,7 +43,7 @@ export function LandingPage({ onSignIn }: Props) {
               <p className="text-sm font-medium text-slate-800 mb-3">Sign in to get started</p>
               <GoogleSignInButton onSignIn={onSignIn} />
               <p className="text-[11px] text-slate-400 mt-3 text-center">
-                Free to build and preview. ₹49 unlocks 4 downloads — no subscription.
+                Free to build and preview. ₹49 unlocks 1 downloads — no subscription.
               </p>
             </div>
           </div>
@@ -92,7 +92,7 @@ export function LandingPage({ onSignIn }: Props) {
             </div>
             <div className="bg-indigo-600 rounded-xl p-5 text-left">
               <div className="text-white font-semibold">Premium — ₹49</div>
-              <div className="text-indigo-100 text-[12px] mt-1">4 verified downloads · PDF + DOCX · Credits never expire</div>
+              <div className="text-indigo-100 text-[12px] mt-1">1 verified downloads · PDF + DOCX · Credits never expire</div>
             </div>
           </div>
         </div>
