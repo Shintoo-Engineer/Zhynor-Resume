@@ -1,11 +1,9 @@
+
 export interface UserProfile {
   id: string;
   name: string;
   email: string;
   photoURL?: string;
-  credits: number;
-  isPremium: boolean;
-  isGoogleVerified: boolean;
 }
 
 export interface PersonalInfo {
@@ -107,7 +105,6 @@ export interface ResumeTemplate {
   fontDisplay: string;
   fontBody: string;
   layout: 'single' | 'sidebar';
-  isPremium?: boolean;
   bestFor: string;
   description: string;
 }
@@ -129,7 +126,13 @@ export interface AtsScoreResult {
   suggestedKeywords: string[];
   formattingIssues: string[];
   reviewPoints: {
-    category: 'Grammar' | 'Length' | 'Action Verbs' | 'Metrics' | 'Contact' | 'Structure';
+    category:
+      | 'Grammar'
+      | 'Length'
+      | 'Action Verbs'
+      | 'Metrics'
+      | 'Contact'
+      | 'Structure';
     status: 'pass' | 'fail' | 'warning';
     message: string;
   }[];
@@ -141,19 +144,4 @@ export interface JobMatchResult {
   suggestedSkills: string[];
   missingTechnologies: string[];
   feedback: string;
-}
-
-// gpay / phonepe / paytm are direct zero-fee UPI deep links; razorpay covers
-// card, netbanking and any other UPI app via the hosted checkout widget.
-export type PaymentMethod = 'razorpay';
-
-export interface CreditTransaction {
-  id: string;
-  userId: string;
-  amount: number;
-  credits: number;
-  status: 'pending' | 'success' | 'failed';
-  method: PaymentMethod;
-  reference: string;
-  timestamp: string;
 }
